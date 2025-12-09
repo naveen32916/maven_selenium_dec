@@ -15,7 +15,7 @@ public class operation_to_find_and_click {
    
   By search=By.id("global-search-input");
   By text=By.linkText("News");
-  By store=By.xpath("//div[@class='logo__img']/img[1]");
+  By store=By.xpath("//a[@class='logo']");
   public void selection() {
 	 driver.findElement(search).click();
   }
